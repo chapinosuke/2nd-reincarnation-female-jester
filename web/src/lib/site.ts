@@ -11,6 +11,12 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    id: '2026-12-26-volume-five',
+    date: '2026-12-26',
+    title: '第5巻「拍手の値段」が完結しました',
+    body: '第58〜62話を追加しました。カルダスから届いた返事、傷つけたかもしれない客との再会、そして高額の貸し切り公演。ミアの初めての舞台が、幕を下ろします。',
+  },
+  {
     id: '2026-10-10-volume-five-opening',
     date: '2026-10-10',
     title: '第57話まで追加し、人物・世界観・帳簿を更新しました',
