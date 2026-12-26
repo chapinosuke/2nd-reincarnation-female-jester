@@ -83,6 +83,7 @@ export const ARCS: Arc[] = [
   { no: '九', title: '第5巻　拍手の値段', from: 55, to: 62 },
   { no: '十', title: '第6巻　行き先の読めない依頼書', from: 63, to: 72 },
   { no: '十一', title: '第7巻　迷宮の客引き', from: 73, to: 82 },
+  { no: '十二', title: '第8巻　魔王の倒しかた', from: 83, to: 92 },
 ];
 
 /**
