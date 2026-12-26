@@ -49,9 +49,14 @@ export async function getChapters(): Promise<ChapterMeta[]> {
 
 const KANJI_NUMERALS = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
 
-/** 1〜99 を漢数字にする（判子表記用） */
+/** 1〜999 を漢数字にする（判子表記用） */
 export function toKanji(n: number): string {
-  if (n <= 0 || n > 99) return String(n);
+  if (n <= 0 || n > 999) return String(n);
+  if (n >= 100) {
+    const hundreds = Math.floor(n / 100);
+    const rest = n % 100;
+    return (hundreds === 1 ? '' : KANJI_NUMERALS[hundreds]) + '百' + (rest ? toKanji(rest) : '');
+  }
   if (n <= 9) return KANJI_NUMERALS[n];
   const tens = Math.floor(n / 10);
   const ones = n % 10;
